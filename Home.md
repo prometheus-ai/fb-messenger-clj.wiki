@@ -11,8 +11,3 @@ To start using the Facebook Messenger Send/Receive service you'll need to setup 
 5. In the sidebar on the left click on "Messenger", select your page and copy the Page Access Token.
 
    [[https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/fb-page-access-token.png|alt=Copy the FB Page Access Token]]
-
-### Usage Examples
-
-* Send a text message
-* Echo Bot
