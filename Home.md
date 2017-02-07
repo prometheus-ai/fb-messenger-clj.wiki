@@ -6,11 +6,11 @@ To start using the Facebook Messenger Send/Receive service you'll need to setup 
 2. If you haven't already, create a Facebook Developer Account [here](https://developers.facebook.com/).
 3. Log in to your Facebook Developer Account and create a new app.
 
-  ![Create a new FB App](doc/fb-add-app.png)
+   [[https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/fb-add-app.png|alt=Create a new FB App]]
 
 5. In the sidebar on the left click on "Messenger", select your page and copy the Page Access Token.
 
-  ![Copy the FB Page Access Token](doc/fb-page-access-token.png)
+   [[https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/fb-page-access-token.png|alt=Copy the FB Page Access Token]]
 
 ### Usage Examples
 
