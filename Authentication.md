@@ -8,7 +8,7 @@ The function `authenticate` takes both the params from the request and the token
 
 It can be used with any http library. As an example, take the function to handle a request with compojure:
 
-```
+```clojure
 (defn bot-authenticate [{:keys [params]}]
   (fb-messenger.auth/authenticate params "my-token"))
 
