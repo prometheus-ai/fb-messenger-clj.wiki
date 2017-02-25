@@ -15,3 +15,12 @@ It can be used with any http library. As an example, take the function to handle
 (def bot-routes
   (GET "/" request (bot-authenticate request)))
 ```
+
+If you want to set the token and not pass it with every request:
+
+```clojure
+(fb-messenger.auth/set-token "my-token")
+
+(defn bot-authenticate [{:keys [params]}]
+  (fb-messenger.auth/authenticate params))
+```
