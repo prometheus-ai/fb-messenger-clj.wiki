@@ -10,7 +10,7 @@ It can be used with any http library. As an example, take the function to handle
 
 ```clojure
 (defn bot-authenticate [{:keys [params]}]
-  (fb-messenger.auth/authenticate params "my-token"))
+  (fb-messenger.auth/authenticate "my-token" params))
 
 (def bot-routes
   (GET "/" request (bot-authenticate request)))
