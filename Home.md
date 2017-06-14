@@ -4,7 +4,7 @@ Welcome to the fb-messenger-clj wiki!
 
 The documentation and library are designed to support people with developer experience as well as people who don't have developer experience who want to learn to code.
 
-Why Clojure? Find out [here](https://www.netidee.at/node/443).
+Why Clojure? Find out [here (netidee project blog)](https://www.netidee.at/node/443).
 
 To start creating your Facebook Messenger App begin with creating your Facebook Page as described in the tutorial [here](https://github.com/prometheus-ai/fb-messenger-clj/wiki/Facebook-Setup).
 
