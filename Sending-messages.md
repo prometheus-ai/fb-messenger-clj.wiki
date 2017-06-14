@@ -14,7 +14,7 @@ You can also configure the base-url and the token once and only pass the other t
 
 ```clojure
 (fb-messenger.send/set-base-url! "https://graph.facebook.com/v2.6")
-(fb-messenger.send/set-token! "token")
+(fb-messenger.send/set-page-access-token! "token")
 (fb-messenger.send/send-message "recipient-id" "text")
 ```
 
