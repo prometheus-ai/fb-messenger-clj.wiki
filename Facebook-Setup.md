@@ -2,7 +2,7 @@
 
 To start using the Facebook Messenger Send/Receive service you'll need to setup a Facebook Page, Facebook App, create a Page Access Token and link the app to the page. We'll run through this step by step.
 
-1. Create a [Facebook Page](facebook.com/pages/create)
+1. Create a [Facebook Page](https://facebook.com/pages/create)
 2. If you haven't already, create a Facebook Developer Account [here](https://developers.facebook.com/).
 3. Log in to your Facebook Developer Account and create a new app.
 
