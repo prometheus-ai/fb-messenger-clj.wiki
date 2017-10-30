@@ -4,7 +4,7 @@ Welcome to the fb-messenger-clj wiki!
 
 The documentation and library are designed to support people with developer experience as well as people who don't have developer experience who want to learn to code.
 
-Make sure to browse the [Application Examples and Code Snippets](https://github.com/prometheus-ai/fb-messenger-clj/wiki/Application-Examples) section to quickly get up & running.
+Browse the collection of [Application Examples and Code Snippets](https://github.com/prometheus-ai/fb-messenger-clj/wiki/Application-Examples) section to quickly get up and running.
 
 Why Clojure? Find out [here (netidee project blog)](https://www.netidee.at/node/443).
 
