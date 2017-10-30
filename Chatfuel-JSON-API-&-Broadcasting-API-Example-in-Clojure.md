@@ -28,7 +28,9 @@ A few use cases for processing an incoming request could be to save input data i
 (def chatfuel-token (env :chatfuel-token))
 ```
 
-**Chatfuel Token for Broadcasting**
+**Process incoming request & Broadcasting API**
+
+We do a `POST` request to the Chatfuel Broadcasting API with required parameters and custom attributes in `JSON`.
 
 ```clj
 (defn handle-chatfuel-message [request]
