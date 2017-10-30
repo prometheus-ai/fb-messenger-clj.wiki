@@ -1,0 +1,47 @@
+This is a guide on how to set up [Chatfuel](https://www.chatfuel.com) to process messages via the Chatfuel API on the server side. And further on how to send a message to the user via Chatfuel's [Broadcasting API](http://docs.chatfuel.com/broadcasting/broadcasting-documentation/broadcasting-api) on the server side.
+
+## Process requests from Chatfuel JSON API
+
+Add the JSON API Plugin:
+
++ image
++ json api image
++ example card image
+
+
+## Handle the route in your Clojure app
+
+```clj
+(defroutes app-routes
+  (GET "/chatfuel" request (println request) (api/handle-chatfuel-message request))
+```
+
+## Process message & return a message to the user via the Broadcasting API
+
+A few use cases for processing an incoming request could be to save input data into a database, process data further in a different API, process images or media attachments, …
+
+**Chatfuel Token for Broadcasting**
+
++ image of chatfuel token
+
+```clj
+(def chatfuel-token (env :chatfuel-token))
+```
+
+**Chatfuel Token for Broadcasting**
+
+```clj
+(defn handle-chatfuel-message [request]
+  (let [data (get-in request [:params])
+        messenger-user-id (get data "messenger user id")]
+    ;Process message here (save to DB, send to another API, process image, …)
+    ;Broadcast a message to user(s)
+    (clj-http/post (str "https://api.chatfuel.com/bots/5937eda8e4b0ef6701357a40/users/" messenger-user-id "/send?chatfuel_token=" chatfuel-token "&chatfuel_block_name=API")
+      {:form-params {:booking_user "Rich Hickey"} :content-type :json})))
+```
+
+## Set up the block to send to the user at Chatfuel
+
+In this guide we named the block "API" (as seen in the URL above `&chatfuel_block_name=API`.
+
+Chatfuel's Broadcasting API enables you to send any block from the bot’s structure or set user attributes via an API call. Find more details on how to use it [here](http://docs.chatfuel.com/broadcasting/broadcasting-documentation/broadcasting-api).
