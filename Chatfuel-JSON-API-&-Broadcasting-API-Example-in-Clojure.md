@@ -44,6 +44,6 @@ We do a `POST` request to the Chatfuel Broadcasting API with required parameters
 
 ## Set up the block to send to the user at Chatfuel
 
-In this guide we named the block "API" (as seen in the URL above `&chatfuel_block_name=API`.
+In this guide we named the block "API" (as seen in the URL above: `&chatfuel_block_name=API`).
 
 Chatfuel's Broadcasting API enables you to send any block from the bot’s structure or set user attributes via an API call. Find more details on how to use it [here](http://docs.chatfuel.com/broadcasting/broadcasting-documentation/broadcasting-api).
