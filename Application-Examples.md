@@ -9,4 +9,5 @@ Further Examples:
 * [Facebook Messenger Bot in Clojure on Heroku](https://github.com/allanberger/fb-bot-clj-heroku)
 * [Facebook Messenger Bot in Clojure on Google App Engine](https://github.com/lemmings-io/facebook-messenger-google-app-engine)
 * [Using the Chatfuel JSON API & Broadcasting API](https://github.com/prometheus-ai/fb-messenger-clj/wiki/Chatfuel-JSON-API-&-Broadcasting-API-Example-in-Clojure)
+* [Facebook Messenger NLP](https://developers.facebook.com/docs/messenger-platform/built-in-nlp)
 * [ClojureScript on the server side using Lumo](https://glitch.com/edit/#!/lumo-clojurescript)
