@@ -2,12 +2,16 @@ This is a guide on how to set up [Chatfuel](https://www.chatfuel.com) to process
 
 ## Process requests from Chatfuel JSON API
 
-Add the JSON API Plugin:
+JSON API Plugin Configuration:
 
-+ image
-+ json api image
-+ example card image
+Click the `+` tab:
+[[https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/chatfuel-add-card.png|alt=chatfuel-plus]]
 
+Select the JSON API Plugin:
+[[https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/chatfuel-json-api.png|alt=chatfuel-json-api]]
+
+Add the corresponding URL to your server, in this case we use a ngrok URL for local development:
+[[https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/chatfuel-json-api-plugin.png|alt=chatfuel-json-api-plugin-config]]
 
 ## Handle the route in your Clojure app
 
@@ -42,8 +46,10 @@ We do a `POST` request to the Chatfuel Broadcasting API with required parameters
       {:form-params {:booking_user "Rich Hickey"} :content-type :json})))
 ```
 
-## Set up the block to send to the user at Chatfuel
+## Create the block to send to the user in Chatfuel
 
 In this guide we named the block "API" (as seen in the URL above: `&chatfuel_block_name=API`).
+
+[[https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/chatfuel-block-to-broadcast.png|alt=chatfuel-block-for-broadcasting]]
 
 Chatfuel's Broadcasting API enables you to send any block from the bot’s structure or set user attributes via an API call. Find more details on how to use it [here](http://docs.chatfuel.com/broadcasting/broadcasting-documentation/broadcasting-api).
