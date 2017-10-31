@@ -1,6 +1,12 @@
 Here is a collection of application examples to get up & running with Facebook Messenger Bots straight forward:
 
+Examples using fb-messenger-clj:
+
 * [Facebook Messenger Bot Example using `prometheus-ai/fb-messenger-clj`](https://github.com/prometheus-ai/prometheus-sample)
+
+Further Examples:
+
 * [Facebook Messenger Bot in Clojure on Heroku](https://github.com/allanberger/fb-bot-clj-heroku)
 * [Facebook Messenger Bot in Clojure on Google App Engine](https://github.com/lemmings-io/facebook-messenger-google-app-engine)
 * [Using the Chatfuel JSON API & Broadcasting API](https://github.com/prometheus-ai/fb-messenger-clj/wiki/Chatfuel-JSON-API-&-Broadcasting-API-Example-in-Clojure)
+* [ClojureScript on the server side using Lumo](https://glitch.com/edit/#!/lumo-clojurescript)
