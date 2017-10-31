@@ -8,7 +8,7 @@ JSON API Plugin Configuration:
 
 Click the `+` tab:
 
-![chatfuel-plus](https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/chatfuel-adder-card.png)
+![chatfuel-plus](https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/chatfuel-add-card.png)
 
 Select the JSON API Plugin:
 ![chatfuel-json-api](https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/chatfuel-json-api.png)
