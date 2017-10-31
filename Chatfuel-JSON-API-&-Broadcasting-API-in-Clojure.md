@@ -1,4 +1,4 @@
-This is a guide on how to set up [Chatfuel](https://www.chatfuel.com) to process messages via the Chatfuel API on the server side. And further on how to send a message to the user via Chatfuel's [Broadcasting API](http://docs.chatfuel.com/broadcasting/broadcasting-documentation/broadcasting-api) on the server side.
+This is a guide on how to set up [Chatfuel](https://www.chatfuel.com) to process messages via the Chatfuel API on your server side application. And further on how to send a message to the user via Chatfuel's [Broadcasting API](http://docs.chatfuel.com/broadcasting/broadcasting-documentation/broadcasting-api) from your application.
 
 You can easily integrate this into the Prometheus AI [Facebook Messenger Bot Sample](https://github.com/prometheus-ai/prometheus-sample).
 
