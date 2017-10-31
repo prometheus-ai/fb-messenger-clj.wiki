@@ -3,8 +3,14 @@ A collection of resources with user experience best practices for Facebook Messe
 * [How to build a great bot (f8 2017 - Video 17:09mins)](https://developers.facebook.com/videos/f8-2017/how-to-build-a-great-bot/)
 
 * [Facebook Messenger Design Best Practices](https://developers.facebook.com/docs/messenger-platform/design-resources/guidelines)
-
-* [Designing for Messenger](https://developers.facebook.com/docs/messenger-platform/design-resources)
+  * Design Strategy
+  * Conversation vs. GUI
+  * Design Principles
+  * Language & Editorial Voice
+  * Writing Interactions
+  * Tips for Sounding Conversational
+  * Updates and Alerts
+  * Fail States
 
 * [Cheat Sheet: All Facebook Messenger Bots Interactions](https://chatbotsmagazine.com/cheat-sheet-all-facebook-chatbot-interactions-4b14e4e00178)
 
