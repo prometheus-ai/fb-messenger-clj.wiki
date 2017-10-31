@@ -1,4 +1,4 @@
-## Welcome to the fb-messenger-clj wiki!
+## Welcome to the fb-messenger-clj Wiki!
 
 [`fb-messenger-clj`](https://github.com/prometheus-ai/fb-messenger-clj) is a Clojure helper library for building Facebook Messenger Apps.
 
@@ -16,8 +16,9 @@ If you've already done the step above, you might head straight to the Prometheus
 
 Make sure to check out the collection with [Application Examples and Code Snippets](https://github.com/prometheus-ai/fb-messenger-clj/wiki/Application-Examples) with support for Heroku, Google App Engine, Chatfuel and more.
 
-## Library Documentation for `fb-messenger-clj`
+## Library Documentation
 
+* [README](https://github.com/prometheus-ai/fb-messenger-clj/blob/master/README.md)
 * [Authentication](https://github.com/prometheus-ai/fb-messenger-clj/wiki/Authentication)
 * [Sending Messages](https://github.com/prometheus-ai/fb-messenger-clj/wiki/Sending-messages)
 
