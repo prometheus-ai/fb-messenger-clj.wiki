@@ -18,7 +18,7 @@ Add the corresponding URL to your server, in this case we use a ngrok URL for lo
 
 ## Handle the route in your Clojure app
 
-In the [prometheus-ai/prometheus-sample](https://github.com/prometheus-ai/prometheus-sample) you would add this to [handler.clj](https://github.com/prometheus-ai/prometheus-sample/blob/master/src/prometheus_sample/handler.clj#L10-L16)
+In the [prometheus-ai/prometheus-sample](https://github.com/prometheus-ai/prometheus-sample) you would add this to [handler.clj](https://github.com/prometheus-ai/prometheus-sample/blob/master/src/prometheus_sample/handler.clj#L10-L16).
 
 ```clj
 (defroutes app-routes
@@ -34,6 +34,8 @@ A few use cases for processing an incoming request could be to save input data i
 Copy the broadcasting token from Chatfuel in the `Configure` tab:
 ![Chatfuel Broadcasting Token](https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/chatfuel-broadcasting-token.png)
 
+In the [prometheus-ai/prometheus-sample](https://github.com/prometheus-ai/prometheus-sample) you would add this to [bot.clj](https://github.com/prometheus-ai/prometheus-sample/blob/master/src/prometheus_sample/bot.clj).
+
 Define a variable for the `chatfuel-token`:
 ```clj
 (def chatfuel-token (env :chatfuel-token))
@@ -42,6 +44,8 @@ Define a variable for the `chatfuel-token`:
 **Process incoming request & Broadcasting API**
 
 We do a `POST` request to the Chatfuel Broadcasting API with required parameters and custom attributes in `JSON`.
+
+In the [prometheus-ai/prometheus-sample](https://github.com/prometheus-ai/prometheus-sample) you would add this to [bot.clj](https://github.com/prometheus-ai/prometheus-sample/blob/master/src/prometheus_sample/bot.clj).
 
 ```clj
 (defn handle-chatfuel-message [request]
