@@ -11,9 +11,11 @@ Click the `+` tab in the block where to trigger the JSON API call:
 ![chatfuel-plus](https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/chatfuel-add-card.png)
 
 Select the JSON API Plugin:
+
 ![chatfuel-json-api](https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/chatfuel-json-api.png)
 
 Add the corresponding URL to your server, in this case we use a ngrok URL for local development:
+
 ![chatfuel-json-api-plugin](https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/chatfuel-json-api-plugin.png)
 
 ## Handle the route in your Clojure app
@@ -32,11 +34,13 @@ A few use cases for processing an incoming request could be to save input data i
 **Chatfuel Token for Broadcasting**
 
 Copy the broadcasting token from Chatfuel in the `Configure` tab:
+
 ![Chatfuel Broadcasting Token](https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/chatfuel-broadcasting-token.png)
 
 In the [prometheus-ai/prometheus-sample](https://github.com/prometheus-ai/prometheus-sample) you would add this to [bot.clj](https://github.com/prometheus-ai/prometheus-sample/blob/master/src/prometheus_sample/bot.clj).
 
 Define a variable for the `chatfuel-token`:
+
 ```clj
 (def chatfuel-token (env :chatfuel-token))
 ```
