@@ -1,10 +1,13 @@
 This is a guide on how to set up [Chatfuel](https://www.chatfuel.com) to process messages via the Chatfuel API on the server side. And further on how to send a message to the user via Chatfuel's [Broadcasting API](http://docs.chatfuel.com/broadcasting/broadcasting-documentation/broadcasting-api) on the server side.
 
+You can easily integrate this into the Prometheus AI [Facebook Messenger Bot Sample](https://github.com/prometheus-ai/prometheus-sample).
+
 ## Process requests from Chatfuel JSON API
 
 JSON API Plugin Configuration:
 
 Click the `+` tab:
+
 ![chatfuel-plus](https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/chatfuel-add-card.png)
 
 Select the JSON API Plugin:
@@ -14,6 +17,8 @@ Add the corresponding URL to your server, in this case we use a ngrok URL for lo
 ![chatfuel-json-api-plugin](https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/chatfuel-json-api-plugin.png)
 
 ## Handle the route in your Clojure app
+
+In the [prometheus-ai/prometheus-sample](https://github.com/prometheus-ai/prometheus-sample) you would add this to [handler.clj](https://github.com/prometheus-ai/prometheus-sample/blob/master/src/prometheus_sample/handler.clj#L10-L16)
 
 ```clj
 (defroutes app-routes
