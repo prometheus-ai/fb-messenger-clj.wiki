@@ -12,7 +12,7 @@ To start creating your Facebook Messenger App begin with creating your Facebook 
 
 **2. Create your bot in Clojure**
 
-If you've already done the step above, you might head straight to the Prometheus AI [Facebook Messenger Sample](https://github.com/prometheus-ai/prometheus-sample) to get your bot up and running in Clojure in a few minutes.
+If you've already done the step above, you might head straight to the Prometheus AI [Facebook Messenger Sample](https://github.com/prometheus-ai/prometheus-sample) to get your bot up and running in your local Clojure environment in a few minutes.
 
 Make sure to check out the collection with [Application Examples and Code Snippets](https://github.com/prometheus-ai/fb-messenger-clj/wiki/Application-Examples) with support for Heroku, Google App Engine, Chatfuel and more.
 
