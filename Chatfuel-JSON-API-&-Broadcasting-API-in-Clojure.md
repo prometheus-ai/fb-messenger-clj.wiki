@@ -29,6 +29,7 @@ A few use cases for processing an incoming request could be to save input data i
 Copy the broadcasting token from Chatfuel in the `Configure` tab:
 ![Chatfuel Broadcasting Token](https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/chatfuel-broadcasting-token.png)
 
+Define a variable for the `chatfuel-token`:
 ```clj
 (def chatfuel-token (env :chatfuel-token))
 ```
