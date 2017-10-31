@@ -12,6 +12,6 @@ To start using the Facebook Messenger Send/Receive service you'll need to setup 
 
    [[https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/fb-page-access-token.png|alt=Copy the FB Page Access Token]]
 
-If you're finished with the steps above, continue building your Facebook Messenger Bot.
+If you're finished with the steps above, start building your Facebook Messenger Bot.
 
 Browse the [examples](https://github.com/prometheus-ai/fb-messenger-clj/wiki/Application-Examples) or use the Prometheus AI [Facebook Messenger Sample](https://github.com/prometheus-ai/prometheus-sample) to get your bot up and running in Clojure in a few minutes.
