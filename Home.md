@@ -16,7 +16,16 @@ If you've already done the step above, you might head straight to the Prometheus
 
 Make sure to check out the collection with [Application Examples and Code Snippets](https://github.com/prometheus-ai/fb-messenger-clj/wiki/Application-Examples) with support for Heroku, Google App Engine, Chatfuel and more.
 
-Why Clojure? Find out [here (netidee project blog)](https://www.netidee.at/node/443).
+## Library Documentation for `fb-messenger-clj`
 
+* [Authentication](https://github.com/prometheus-ai/fb-messenger-clj/wiki/Authentication)
+* [Sending Messages](https://github.com/prometheus-ai/fb-messenger-clj/wiki/Sending-messages)
+
+## Further Links
+
+[Collection of UX Best Practices](https://github.com/prometheus-ai/fb-messenger-clj/wiki/User-Experience-Best-Practices)
+
+## Why Clojure?
+Find out [here (netidee project blog)](https://www.netidee.at/node/443).
 
 ![Facebook Messenger App](https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/facebook-messenger-platform-placeholder.png)
