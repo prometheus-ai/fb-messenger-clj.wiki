@@ -6,7 +6,7 @@ You can easily integrate this into the Prometheus AI [Facebook Messenger Bot Sam
 
 JSON API Plugin Configuration:
 
-Click the `+` tab:
+Click the `+` tab in the block where to trigger the JSON API call:
 
 ![chatfuel-plus](https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/chatfuel-add-card.png)
 
