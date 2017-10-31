@@ -5,13 +5,13 @@ This is a guide on how to set up [Chatfuel](https://www.chatfuel.com) to process
 JSON API Plugin Configuration:
 
 Click the `+` tab:
-[[https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/chatfuel-add-card.png|alt=chatfuel-plus]]
+![chatfuel-plus](https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/chatfuel-add-card.png)
 
 Select the JSON API Plugin:
-[[https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/chatfuel-json-api.png|alt=chatfuel-json-api]]
+![chatfuel-json-api](https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/chatfuel-json-api.png)
 
 Add the corresponding URL to your server, in this case we use a ngrok URL for local development:
-[[https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/chatfuel-json-api-plugin.png|alt=chatfuel-json-api-plugin-config]]
+![chatfuel-json-api-plugin](https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/chatfuel-json-api-plugin.png)
 
 ## Handle the route in your Clojure app
 
@@ -26,7 +26,8 @@ A few use cases for processing an incoming request could be to save input data i
 
 **Chatfuel Token for Broadcasting**
 
-+ image of chatfuel token
+Copy the broadcasting token from Chatfuel in the `Configure` tab:
+![Chatfuel Broadcasting Token](https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/chatfuel-broadcasting-token.png)
 
 ```clj
 (def chatfuel-token (env :chatfuel-token))
@@ -50,6 +51,8 @@ We do a `POST` request to the Chatfuel Broadcasting API with required parameters
 
 In this guide we named the block "API" (as seen in the URL above: `&chatfuel_block_name=API`).
 
-[[https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/chatfuel-block-to-broadcast.png|alt=chatfuel-block-for-broadcasting]]
+![chatfuel-block-for-broadcasting](https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/chatfuel-block-to-broadcast.png)
+
+![Broadcasted Message](https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/chatfuel-broadcasting-example.png)
 
 Chatfuel's Broadcasting API enables you to send any block from the bot’s structure or set user attributes via an API call. Find more details on how to use it [here](http://docs.chatfuel.com/broadcasting/broadcasting-documentation/broadcasting-api).
