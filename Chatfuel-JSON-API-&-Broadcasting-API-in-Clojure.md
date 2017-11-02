@@ -39,7 +39,7 @@ Copy the broadcasting token from Chatfuel in the `Configure` tab:
 
 In the [prometheus-ai/prometheus-sample](https://github.com/prometheus-ai/prometheus-sample) you would add this to [bot.clj](https://github.com/prometheus-ai/prometheus-sample/blob/master/src/prometheus_sample/bot.clj).
 
-Define an environment variable for the `chatfuel-token` and assign it, or alternatively assign the token directly as string:
+Define an environment variable for the `chatfuel-token` (in `profiles.clj`) and assign it to a global variable, or alternatively assign the token directly as string:
 
 ```clj
 (def chatfuel-token (env :chatfuel-token))
