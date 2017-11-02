@@ -6,7 +6,8 @@ Learn more about Facebook Messenger's Built-in NLP have a look at the [Official 
 
 Via Facebook:
 ```
-By default, Messenger's built-in NLP detects the following entities in English only:
+By default, Messenger's built-in NLP detects the
+following entities in English only:
 
 * Greetings
 * Thanks
@@ -26,12 +27,15 @@ Follow the steps in this [section](https://developers.facebook.com/docs/messenge
 
 Via Facebook:
 ```
-In your message webhook, you can update the logic used to respond to messages by taking advantage of DefaultNLP.
+In your message webhook, you can update the logic used
+to respond to messages by taking advantage of DefaultNLP.
 
-For example, if you have a handleMessage() function in your webhook that responds to each message received,
-you can use the greeting entity to send an appropriate response.
+For example, if you have a handleMessage() function in your
+webhook that responds to each message received, you can use
+the greeting entity to send an appropriate response.
 
-… Replicate this logic for other entities, and you will be on your way to using built-in NLP!
+… Replicate this logic for other entities, and you
+will be on your way to using built-in NLP!
 ```
 
 In the [prometheus-ai/prometheus-sample](https://github.com/prometheus-ai/prometheus-sample) you would add this to [bot.clj](https://github.com/prometheus-ai/prometheus-sample/blob/master/src/prometheus_sample/bot.clj#L10-L19).
