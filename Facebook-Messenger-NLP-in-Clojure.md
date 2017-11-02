@@ -38,6 +38,31 @@ will be on your way to using built-in NLP!
 
 In the [prometheus-ai/prometheus-sample](https://github.com/prometheus-ai/prometheus-sample) you would add this to  the `on-message` handler in [bot.clj](https://github.com/prometheus-ai/prometheus-sample/blob/master/src/prometheus_sample/bot.clj#L10-L19).
 
+For example, the message, "bye, see you tomorrow at 4pm" would include the following entities:
+
+```
+{...,
+  nlp: {
+    entities: {
+      "datetime": [
+        {
+          "confidence": 0.97249440664957,
+          "values": ["..."],
+          "value": "2017-05-10T14:00:00.000-07:00",
+          "grain": "hour","type": "value"
+        }
+      ],
+      "greetings": [
+        {
+          "confidence": 0.78910905105147,
+          "value": "true"
+        }
+      ]
+    }
+  }
+}
+```
+
 ```clj
 (defn firstEntity [nlp name]
   (let [nlp-entities (get-in nlp [:entities])
