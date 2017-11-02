@@ -8,8 +8,8 @@ Further Examples:
 
 * [Facebook Messenger Bot in Clojure on Heroku](https://github.com/allanberger/fb-bot-clj-heroku)
 * [Facebook Messenger Bot in Clojure on Google App Engine](https://github.com/lemmings-io/facebook-messenger-google-app-engine)
-* [Using the Chatfuel JSON API & Broadcasting API](https://github.com/prometheus-ai/fb-messenger-clj/wiki/Chatfuel-JSON-API-&-Broadcasting-API-Example-in-Clojure)
 * [Facebook Messenger NLP Example in Clojure](https://github.com/prometheus-ai/fb-messenger-clj/wiki/Facebook-Messenger-NLP-in-Clojure)
+* [Using the Chatfuel JSON API & Broadcasting API](https://github.com/prometheus-ai/fb-messenger-clj/wiki/Chatfuel-JSON-API-&-Broadcasting-API-Example-in-Clojure)
 * [Extract Latitude & Longitude from Images](https://www.netidee.at/prometheus/extracting-latitudelongitude-images)
 * [Distance between two locations in Latitude & Longitude](https://www.netidee.at/prometheus/extracting-latitudelongitude-images)
 * [ClojureScript on the server side using Lumo](https://glitch.com/edit/#!/lumo-clojurescript)
