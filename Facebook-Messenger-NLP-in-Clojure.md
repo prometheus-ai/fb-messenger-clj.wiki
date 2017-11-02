@@ -15,6 +15,8 @@ following entities in English only:
 * Email address
 ```
 
+![Facebook Messenger's Built-in NLP](https://github.com/prometheus-ai/fb-messenger-clj/blob/master/doc/fb-messenger-nlp.png)
+
 **Enable Facebook Messenger's Built-in NLP**
 
 Follow the steps in this [section](https://developers.facebook.com/docs/messenger-platform/built-in-nlp#enabling_nlp) to enable NLP.
