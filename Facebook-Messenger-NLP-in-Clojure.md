@@ -34,7 +34,7 @@ the greeting entity to send an appropriate response.
 will be on your way to using built-in NLP!
 ```
 
-In the [prometheus-ai/prometheus-sample](https://github.com/prometheus-ai/prometheus-sample) you would add this to [bot.clj](https://github.com/prometheus-ai/prometheus-sample/blob/master/src/prometheus_sample/bot.clj#L10-L19).
+In the [prometheus-ai/prometheus-sample](https://github.com/prometheus-ai/prometheus-sample) you would add this to  the `on-message` handler in [bot.clj](https://github.com/prometheus-ai/prometheus-sample/blob/master/src/prometheus_sample/bot.clj#L10-L19).
 
 ```clj
 (defn firstEntity [nlp name]
