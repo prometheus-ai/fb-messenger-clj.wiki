@@ -1,4 +1,4 @@
-This is Facebook's NLP Example ported to `Clojure`.
+This is Facebook's NLP Example on how to [handle a message with entities](https://developers.facebook.com/docs/messenger-platform/built-in-nlp#handling_entities) ported to `Clojure`.
 
 Learn more about Facebook Messenger's Built-in NLP have a look at the [Official Docs](https://developers.facebook.com/docs/messenger-platform/built-in-nlp).
 
