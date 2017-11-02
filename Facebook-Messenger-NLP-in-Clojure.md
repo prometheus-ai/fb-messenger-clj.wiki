@@ -1,5 +1,3 @@
-# Facebook Messenger NLP in Clojure
-
 This is Facebook's NLP Example ported to `Clojure`.
 
 Learn more about Facebook Messenger's Built-in NLP have a look at the [Official Docs](https://developers.facebook.com/docs/messenger-platform/built-in-nlp).
