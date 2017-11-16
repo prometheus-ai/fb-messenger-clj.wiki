@@ -5,10 +5,10 @@ To respond to users using your bot, you can use the `send-message` function.
 To send a message to a facebook user, you can use the following function:
 
 ```clojure
-(fb-messenger.send/send-message "https://graph.facebook.com/v2.6" "token" "recipient-id" (text-message "text"))
+(fb-messenger.send/send-message "token" "recipient-id" (text-message "text"))
 ```
 
-Replace the `token` with the page token you received from facebook and the `recipient-id` with the id of the user you want to send the message to. Most likely you'll send a message in response to a message you received. The received message contains the `recipient-id`.
+Replace the `token` with the `page access token` you received from facebook and the `recipient-id` with the id of the user you want to send the message to. Most likely you'll send a message in response to a message you received. The received message contains the `recipient-id`.
 
 You can also configure the base-url and the token once and only pass the other two parameters to the `send-message` function:
 
