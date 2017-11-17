@@ -18,4 +18,5 @@ You can also configure the base-url and the token once and only pass the other t
 (fb-messenger.send/send-message "recipient-id" (text-message "text"))
 ```
 
+Note on `fb-messenger.send/set-base-url!`:
 This library uses the "https://graph.facebook.com/v2.6" as a default for the `base-url`, so you do not need to set it manually if you intend to use this version of the facebook graph API. 
