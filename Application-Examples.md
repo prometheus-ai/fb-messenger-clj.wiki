@@ -2,8 +2,8 @@ Here is a collection of application examples to get up & running with Facebook M
 
 Examples using fb-messenger-clj:
 
-* `prometheus-sample`, a Facebook Messenger Bot Example using [`prometheus-ai/fb-messenger-clj`](https://github.com/prometheus-ai/prometheus-sample)
-* `prometheus-sample-heroku`, a Facebook Messenger Bot Example live and in production on Heroku using [`prometheus-ai/fb-messenger-clj-heroku`](https://github.com/prometheus-ai/prometheus-sample-heroku). Demo on [Youtube](https://www.youtube.com/watch?v=GAME1ZatETU).
+* [`prometheus-sample`](https://github.com/prometheus-ai/prometheus-sample), a Facebook Messenger Bot Example using prometheus-ai/fb-messenger-clj
+* [`prometheus-sample-heroku`](https://github.com/prometheus-ai/prometheus-sample-heroku), a Facebook Messenger Bot Example live and in production on Heroku using prometheus-ai/fb-messenger-clj. Demo on [Youtube](https://www.youtube.com/watch?v=GAME1ZatETU).
 
 Further Examples:
 
